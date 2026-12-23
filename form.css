@@ -1,0 +1,178 @@
+.lrfq-action {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    margin-block: 1.3rem;
+}
+.lrfq-action .button {
+    display: inline-block;
+    padding: 0.9em 1.4em;
+    border: 0;
+    border-radius: 0.45rem;
+    color: var(--lrfq-button-fg, white);
+    background: var(--lrfq-button-bg, #20262a);
+    text-decoration: none;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+.lrfq-action .button:hover {
+    background: var(--lrfq-button-hover, #394b54);
+}
+.lrfq-product-action {
+    gap: 11px;
+    margin-block: 0.6rem 1rem;
+}
+.lrfq-product-action label {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9em;
+    flex-wrap: wrap;
+}
+.lrfq-product-action .quantity .qty {
+    box-sizing: border-box;
+    width: 3.631em;
+    min-height: 3.2em;
+    font: inherit;
+    text-align: center;
+}
+.lrfq-product-action .button {
+    font: inherit;
+    border-radius: 0;
+    border: 0;
+    padding: 0.85em 1.15em;
+    min-height: 3.2em;
+    background: var(--lrfq-button-bg, var(--wp--preset--color--contrast, #333));
+    color: var(--lrfq-button-fg, var(--wp--preset--color--base, #fff));
+}
+.lrfq-product-action .button:hover {
+    background: var(--lrfq-button-hover, #444);
+}
+.lrfq-list-link {
+    font-size: 0.9em;
+}
+.single-product form.cart:not(.variations_form):not(.grouped_form),
+.single-product .lrfq-product-action {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+    margin-inline: 0;
+    padding-inline: 0;
+}
+.single-product form.cart:not(.variations_form):not(.grouped_form) .quantity,
+.single-product .lrfq-product-action .quantity {
+    float: none;
+    margin: 0;
+    padding: 0;
+}
+.single-product form.cart:not(.variations_form):not(.grouped_form) .quantity .qty,
+.single-product .lrfq-product-action .quantity .qty {
+    box-sizing: border-box;
+    display: block;
+    width: 65px;
+    height: 58px;
+    min-height: 0;
+    padding: 8px;
+    margin: 0;
+    font: inherit;
+    text-align: center;
+}
+.single-product form.cart:not(.variations_form):not(.grouped_form) .single_add_to_cart_button,
+.single-product .lrfq-product-action .button {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    max-width: 100%;
+    min-height: 58px;
+    margin: 0;
+    padding: 10px 12px;
+    font: inherit;
+    line-height: 1.2;
+    border-radius: 0;
+}
+/* WooCommerce's float clearfix becomes an extra flex item and adds a gap. */
+.single-product.woocommerce div.product form.cart:not(.variations_form):not(.grouped_form)::before,
+.single-product.woocommerce div.product form.cart:not(.variations_form):not(.grouped_form)::after {
+    content: none;
+    display: none;
+}
+.single-product.woocommerce div.product form.cart:not(.variations_form):not(.grouped_form) {
+    margin-bottom: 0.6rem;
+}
+.lrfq {
+    max-width: 48rem;
+    margin-inline: auto;
+}
+.lrfq fieldset {
+    margin: 1.5rem 0;
+    padding: 1.2rem;
+    min-width: 0;
+    border: 1px solid #bbb;
+    border-radius: 0.6rem;
+}
+.lrfq legend {
+    font-weight: 650;
+    padding-inline: 0.35rem;
+}
+.lrfq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+}
+.lrfq label {
+    display: block;
+    font-size: 1rem;
+    min-width: 0;
+}
+.lrfq :is(input:not([type='checkbox']), select, textarea) {
+    box-sizing: border-box;
+    width: 100%;
+    display: block;
+    margin-top: 0.3rem;
+    padding: 0.6rem;
+    border: 1px solid #888;
+    border-radius: 0.3rem;
+    color: #222;
+    background: white;
+    font: inherit;
+}
+.lrfq .lrfq-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+    overflow-wrap: anywhere;
+}
+.lrfq-item span:last-child {
+    flex: 0 0 7rem;
+}
+.lrfq small {
+    display: block;
+}
+.lrfq [role='alert'] {
+    padding: 1rem;
+    color: #842010;
+    background: #fff0eb;
+}
+.lrfq > label {
+    margin-block: 1.2rem;
+}
+.lrfq [hidden] {
+    display: none;
+}
+
+.lrfq-product-hint {
+    flex: 0 0 100%;
+    font-size: 1em;
+    margin-top: 0.5rem;
+    margin-bottom: 0.2rem;
+}

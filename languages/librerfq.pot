@@ -1,0 +1,1876 @@
+msgid ""
+msgstr "Project-Id-Version: LibreRFQ\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/QuotePdf.php:257
+msgid " (excluding shipping)"
+msgstr ""
+
+#: src/quote-editor.php:147
+msgid "(Shipping pending)"
+msgstr ""
+
+#: src/MailTemplates.php:74
+msgid "(expiry reminder)"
+msgstr ""
+
+#: src/quote-editor.php:103
+msgid "(missing / invalid)"
+msgstr ""
+
+#: src/MailTemplates.php:74
+msgid "(online decision)"
+msgstr ""
+
+#: src/MailTemplates.php:74
+msgid "(status update)"
+msgstr ""
+
+#: src/form.php:42
+msgid "* Required fields"
+msgstr ""
+
+#: src/QuotePdf.php:293
+msgid "14 days"
+msgstr ""
+
+#: src/QuotePdf.php:293
+msgid "5 working days"
+msgstr ""
+
+#: src/Frontend.php:299
+msgid "A confirmation email has been sent."
+msgstr ""
+
+#: src/PdfSettings.php:109
+msgid "Accent color"
+msgstr ""
+
+#: src/CustomerAccount.php:128
+msgid "Accept or decline"
+msgstr ""
+
+#: src/Communication.php:40
+msgid "Accept or decline the quotation online:"
+msgstr ""
+
+#: src/QuoteDecision.php:170
+msgid "Accept quotation"
+msgstr ""
+
+#: src/QuoteDecision.php:51
+msgid "Accepted"
+msgstr ""
+
+#: src/detail.php:196
+msgid "Accepted online"
+msgstr ""
+
+#: src/MailTemplates.php:69
+msgid "Acknowledgment (customer)"
+msgstr ""
+
+#: librerfq.php:98
+msgid "Activate LibreRFQ on individual sites."
+msgstr ""
+
+#: src/quote-editor.php:66
+msgid "Add catalogue product"
+msgstr ""
+
+#: src/quote-editor.php:73 src/quote-editor.php:82
+msgid "Add custom line"
+msgstr ""
+
+#: src/manual-request.php:42
+msgid "Add item"
+msgstr ""
+
+#: src/quote-editor.php:69
+msgid "Add product"
+msgstr ""
+
+#: src/ButtonSettings.php:16
+msgid "Add to quote list"
+msgstr ""
+
+#: src/quote-editor.php:97
+msgid "Additional terms (optional)"
+msgstr ""
+
+#: src/detail.php:34 src/Frontend.php:285 src/manual-request.php:25 src/quote-editor.php:130
+msgid "Address line 2"
+msgstr ""
+
+#: src/quote-editor.php:156
+msgid "After finalizing, this revision is immutable. Further changes use a new revision with its own quote number. Send it through customer communication."
+msgstr ""
+
+#: src/PdfSettings.php:119
+msgid "Alignment"
+msgstr ""
+
+#: src/QuotePdf.php:166
+msgid "All amounts in "
+msgstr ""
+
+#: src/Admin.php:113
+msgid "All countries enabled for shipping in WooCommerce"
+msgstr ""
+
+#: src/Admin.php:115
+msgid "All enabled countries except those selected"
+msgstr ""
+
+#: src/quote-editor.php:11
+msgid "All items currently available"
+msgstr ""
+
+#: src/list.php:35
+msgid "All results (all pages)"
+msgstr ""
+
+#: src/list.php:11
+msgid "All statuses"
+msgstr ""
+
+#: src/ButtonSettings.php:75 src/PdfSettings.php:114
+msgid "Appearance"
+msgstr ""
+
+#: src/Settings.php:101
+msgid "Applies from the first draft of each case. Existing quote series retain their format."
+msgstr ""
+
+#: src/ProductRules.php:55
+msgid "Applies to all variations. Shortcode mode still allows requests from the cart."
+msgstr ""
+
+#: src/list.php:80
+msgid "Apply changes as corrections and save previous versions (including status and internal notes)."
+msgstr ""
+
+#: src/quote-editor.php:151
+msgid "Apply shop prices and rates"
+msgstr ""
+
+#: src/detail.php:148
+msgid "Archived PDF"
+msgstr ""
+
+#: src/PdfSettings.php:103
+msgid "Aspect ratio is preserved. The tighter limit determines the actual size."
+msgstr ""
+
+#: src/Reminders.php:45
+msgid "Automatic expiry reminders"
+msgstr ""
+
+#: src/Admin.php:109
+msgid "Automatic quotations"
+msgstr ""
+
+#: src/Admin.php:110
+msgid "Automatically generate and email quotations when all items are available"
+msgstr ""
+
+#: src/Admin.php:152
+msgid "Automation uses the cheapest supported WooCommerce shipping method and the configured tax rules. Requests with messages, short stock or unresolved calculations stay open. Quotes do not reserve stock."
+msgstr ""
+
+#: src/detail.php:200
+msgid "Availability manually checked and agreed."
+msgstr ""
+
+#: src/quote-editor.php:12 src/quote-editor.php:15
+msgid "Available"
+msgstr ""
+
+#: src/QuoteDecision.php:53
+msgid "Awaiting decision"
+msgstr ""
+
+#: src/Frontend.php:294
+msgid "Back to cart"
+msgstr ""
+
+#: src/detail.php:13 src/manual-request.php:6
+msgid "Back to requests"
+msgstr ""
+
+#: src/ButtonSettings.php:78
+msgid "Background color"
+msgstr ""
+
+#: src/detail.php:224
+msgid "Before each correction"
+msgstr ""
+
+#: src/detail.php:37 src/detail.php:61 src/form.php:56 src/manual-request.php:20 src/quote-editor.php:131 src/QuotePdf.php:150
+msgid "Billing address"
+msgstr ""
+
+#: src/Mail.php:78
+msgid "Billing address\n"
+msgstr ""
+
+#: src/PdfSettings.php:89
+msgid "Body text"
+msgstr ""
+
+#: src/ButtonSettings.php:83
+msgid "Button text"
+msgstr ""
+
+#: src/ProductRules.php:35
+msgid "Button via shortcode"
+msgstr ""
+
+#: src/quote-editor.php:128
+msgid "Calculated shipping method"
+msgstr ""
+
+#: src/detail.php:112
+msgid "Cart"
+msgstr ""
+
+#: src/PdfSettings.php:120
+msgid "Center"
+msgstr ""
+
+#: src/detail.php:7
+msgid "Changes saved."
+msgstr ""
+
+#: src/detail.php:99
+msgid "Changing the status does not send emails."
+msgstr ""
+
+#: src/Admin.php:173
+msgid "Check contact details or reload the request."
+msgstr ""
+
+#: src/ManualRequest.php:52
+msgid "Check contact details, address, products and quantities."
+msgstr ""
+
+#: src/Transfer.php:273
+msgid "Check file or database."
+msgstr ""
+
+#: src/quote-editor.php:70
+msgid "Check the tax rate before finalizing."
+msgstr ""
+
+#: src/PdfSettings.php:67
+msgid "Choose a local PNG or JPEG logo up to 5 MB."
+msgstr ""
+
+#: src/list.php:41
+msgid "Choose full JSON for reimport. Full exports include personal data and internal notes."
+msgstr ""
+
+#: src/PdfSettings.php:98
+msgid "Choose logo"
+msgstr ""
+
+#: src/detail.php:35 src/Frontend.php:287 src/manual-request.php:26 src/quote-editor.php:130
+msgid "City"
+msgstr ""
+
+#: src/Admin.php:123
+msgid "Clear selection"
+msgstr ""
+
+#: src/Admin.php:19 src/Communication.php:29 src/CustomerAccount.php:105
+msgid "Closed"
+msgstr ""
+
+#: src/quote-editor.php:16
+msgid "Combined demand"
+msgstr ""
+
+#: src/Privacy.php:74
+msgid "Communication"
+msgstr ""
+
+#: src/detail.php:31 src/manual-request.php:23 src/quote-editor.php:130
+msgid "Company / institution"
+msgstr ""
+
+#: src/PdfSettings.php:91
+msgid "Company address"
+msgstr ""
+
+#: src/PdfSettings.php:91
+msgid "Company name"
+msgstr ""
+
+#: src/PdfSettings.php:110
+msgid "Company name, address and logo appear on page 1."
+msgstr ""
+
+#: src/Frontend.php:283
+msgid "Company, school or institution"
+msgstr ""
+
+#: src/detail.php:157
+msgid "Complete validity, shipping cost, payment and delivery terms."
+msgstr ""
+
+#: src/detail.php:21 src/form.php:44 src/list.php:48 src/manual-request.php:11
+msgid "Contact"
+msgstr ""
+
+#: src/Mail.php:73
+msgid "Contact\n"
+msgstr ""
+
+#: src/detail.php:37
+msgid "Contact person"
+msgstr ""
+
+#: src/list.php:25
+msgid "Corrections with prior version saved"
+msgstr ""
+
+#: src/OrderTransfer.php:178
+msgid "Could not create order. Check validity, products and existing orders."
+msgstr ""
+
+#: src/Frontend.php:209
+msgid "Could not save your request. Please try again later."
+msgstr ""
+
+#: src/Frontend.php:289 src/manual-request.php:26 src/quote-editor.php:130
+msgid "Country"
+msgstr ""
+
+#: src/detail.php:35
+msgid "Country (ISO code)"
+msgstr ""
+
+#: src/detail.php:202
+msgid "Create WooCommerce order"
+msgstr ""
+
+#: src/detail.php:188
+msgid "Create a new revision if the customer requests another offer."
+msgstr ""
+
+#: src/list.php:6 src/manual-request.php:5 src/manual-request.php:52
+msgid "Create manual request"
+msgstr ""
+
+#: src/quote-editor.php:24
+msgid "Create quote"
+msgstr ""
+
+#: src/quote-editor.php:24
+msgid "Create revision"
+msgstr ""
+
+#: src/MailTemplates.php:18
+msgid "Current status: {status}"
+msgstr ""
+
+#: src/quote-editor.php:18
+msgid "Current stock minus order holds. Quotes do not reserve stock yet."
+msgstr ""
+
+#: src/manual-request.php:44 src/quote-editor.php:51
+msgid "Custom line"
+msgstr ""
+
+#: src/detail.php:67
+msgid "Customer account"
+msgstr ""
+
+#: src/detail.php:131
+msgid "Customer communication"
+msgstr ""
+
+#: src/manual-request.php:48
+msgid "Customer message"
+msgstr ""
+
+#: src/CustomerAccount.php:105
+msgctxt "CustomerAccount"
+msgid "Received"
+msgstr ""
+
+#: src/Settings.php:60
+msgid "Day"
+msgstr ""
+
+#: src/Reminders.php:48
+msgid "Days before expiry"
+msgstr ""
+
+#: src/MailTemplates.php:70
+msgid "Decision confirmation (customer)"
+msgstr ""
+
+#: src/MailTemplates.php:70
+msgid "Decision notification (shop)"
+msgstr ""
+
+#: src/QuoteDecision.php:170
+msgid "Decline quotation"
+msgstr ""
+
+#: src/QuoteDecision.php:52
+msgid "Declined"
+msgstr ""
+
+#: src/Admin.php:98
+msgid "Default quote terms"
+msgstr ""
+
+#: src/Admin.php:71
+msgid "Defaults saved. Automation requires enabled WooCommerce taxes, eligible countries and complete terms in both languages."
+msgstr ""
+
+#: src/Admin.php:111
+msgid "Delivery countries for automatic quotes"
+msgstr ""
+
+#: src/detail.php:168
+msgid "Delivery history"
+msgstr ""
+
+#: src/Admin.php:101 src/quote-editor.php:118 src/quote-editor.php:159
+msgid "Delivery time"
+msgstr ""
+
+#: src/manual-request.php:45 src/quote-editor.php:74
+msgid "Description"
+msgstr ""
+
+#: src/manual-request.php:29
+msgid "Different shipping address"
+msgstr ""
+
+#: src/ProductRules.php:35
+msgid "Disable requests"
+msgstr ""
+
+#: src/QuotePdf.php:194
+msgid "Disc."
+msgstr ""
+
+#: src/quote-editor.php:47
+msgid "Discount %"
+msgstr ""
+
+#: src/PdfSettings.php:126
+msgid "Document title"
+msgstr ""
+
+#: src/quote-editor.php:39
+msgid "Download PDF"
+msgstr ""
+
+#: src/quote-editor.php:37
+msgid "Draft"
+msgstr ""
+
+#: src/QuotePdf.php:144
+msgid "Draft / not ready to send"
+msgstr ""
+
+#: src/Settings.php:89
+msgid "Each prefix, date value and length keeps its original seed and mode. Existing references are preserved."
+msgstr ""
+
+#: src/CustomerAccount.php:118
+msgid "Earlier revision"
+msgstr ""
+
+#: src/quote-editor.php:90
+msgid "Early payment days"
+msgstr ""
+
+#: src/quote-editor.php:52 src/quote-editor.php:75
+msgid "Stock keeping unit (SKU)"
+msgstr ""
+
+#: src/QuotePdf.php:269
+msgid "Early payment discount"
+msgstr ""
+
+#: src/quote-editor.php:89
+msgid "Early payment discount %"
+msgstr ""
+
+#: src/detail.php:23
+msgid "Edit contact"
+msgstr ""
+
+#: src/form.php:49
+msgid "Email"
+msgstr ""
+
+#: src/detail.php:9
+msgid "Email submission failed."
+msgstr ""
+
+#: src/detail.php:8
+msgid "Email submitted for delivery."
+msgstr ""
+
+#: src/Admin.php:29 src/MailTemplates.php:72
+msgid "Email templates"
+msgstr ""
+
+#: src/MailTemplates.php:73
+msgid "Empty fields use the displayed default. Request details, references and PDF attachments are still added automatically."
+msgstr ""
+
+#: src/ButtonSettings.php:84
+msgid "Empty fields use the translated default text."
+msgstr ""
+
+#: src/Reminders.php:47
+msgid "Enable reminder emails"
+msgstr ""
+
+#: src/quote-editor.php:113
+msgid "Enter translations of negotiated terms and product names. Untranslated terms are marked as original language in the PDF."
+msgstr ""
+
+#: src/detail.php:215 src/list.php:37
+msgid "Exclude contacts, identifiers and free text"
+msgstr ""
+
+#: src/Admin.php:141
+msgid "Exclude countries"
+msgstr ""
+
+#: src/CustomerAccount.php:119
+msgid "Expired"
+msgstr ""
+
+#: src/detail.php:173 src/MailTemplates.php:69
+msgid "Expiry reminder"
+msgstr ""
+
+#: src/detail.php:173 src/Privacy.php:74
+msgid "Failed"
+msgstr ""
+
+#: src/list.php:14
+msgid "Filter"
+msgstr ""
+
+#: src/quote-editor.php:165
+msgid "Finalize quote"
+msgstr ""
+
+#: src/quote-editor.php:164
+msgid "Finalize saved draft"
+msgstr ""
+
+#: src/quote-editor.php:37
+msgid "Finalized revision"
+msgstr ""
+
+#: src/quote-editor.php:161
+msgid "Finalizing disabled. Complete these fields and save the draft"
+msgstr ""
+
+#: src/Settings.php:86
+msgid "First five reference numbers"
+msgstr ""
+
+#: src/detail.php:32 src/form.php:47 src/manual-request.php:13 src/manual-request.php:23 src/quote-editor.php:130
+msgid "First name"
+msgstr ""
+
+#: src/PdfSettings.php:117
+msgid "Font and alignment"
+msgstr ""
+
+#: src/PdfSettings.php:118
+msgid "Font size"
+msgstr ""
+
+#: src/PdfSettings.php:128
+msgid "Footer text (e.g. bank details)"
+msgstr ""
+
+#: src/ButtonSettings.php:71
+msgid "Form submit button"
+msgstr ""
+
+#: src/Frontend.php:286
+msgctxt "Frontend"
+msgid "Postal code"
+msgstr ""
+
+#: src/detail.php:225
+msgid "Full JSON including personal data and internal notes."
+msgstr ""
+
+#: src/list.php:75
+msgid "Full LibreRFQ files only. Existing references are checked for changes. No emails are sent."
+msgstr ""
+
+#: src/detail.php:216
+msgid "Full export includes internal notes."
+msgstr ""
+
+#: src/Settings.php:82
+msgid "Generate random seed"
+msgstr ""
+
+#: src/quote-editor.php:47 src/quote-editor.php:145 src/QuoteDecision.php:159 src/QuotePdf.php:194
+msgid "Gross"
+msgstr ""
+
+#: src/PdfSettings.php:127
+msgid "Header text (above company details)"
+msgstr ""
+
+#: src/PdfSettings.php:110
+msgid "Header text on every page"
+msgstr ""
+
+#: src/PdfSettings.php:82
+msgid "Header · Seller and design"
+msgstr ""
+
+#: src/MailTemplates.php:15
+msgid "Hello {name},\n\nThank you for your inquiry. We will review the requested quantities and get back to you. This confirmation is not a quotation. No order has been placed."
+msgstr ""
+
+#: src/MailTemplates.php:19
+msgid "Hello {name},\n\nYour quotation is valid until {valid_until}. Please contact us if you have any questions or would like a revision."
+msgstr ""
+
+#: src/PdfSettings.php:115
+msgid "Horizontal rule"
+msgstr ""
+
+#: src/ButtonSettings.php:78
+msgid "Hover color"
+msgstr ""
+
+#: src/Settings.php:65
+msgid "Hyphen (-)"
+msgstr ""
+
+#: src/QuoteDecision.php:169
+msgid "I confirm my decision on this quotation."
+msgstr ""
+
+#: src/list.php:19
+msgid "Identical requests"
+msgstr ""
+
+#: src/detail.php:80
+msgid "Identity verified for this request. The matching email account may view issued offers."
+msgstr ""
+
+#: src/list.php:81
+msgid "Import"
+msgstr ""
+
+#: src/list.php:74
+msgid "Import JSON"
+msgstr ""
+
+#: src/list.php:19
+msgid "Imported"
+msgstr ""
+
+#: src/detail.php:185
+msgid "Imported case with an order in its source system"
+msgstr ""
+
+#: src/Admin.php:17 src/Communication.php:28 src/CustomerAccount.php:105
+msgid "In review"
+msgstr ""
+
+#: src/Admin.php:141
+msgid "Include countries"
+msgstr ""
+
+#: src/QuoteTransfer.php:95
+msgid "Incomplete PDF archive"
+msgstr ""
+
+#: src/ProductRules.php:34
+msgid "Inherit category rule"
+msgstr ""
+
+#: src/list.php:49
+msgid "Institution / company"
+msgstr ""
+
+#: src/quote-editor.php:138
+msgid "Internal change reason"
+msgstr ""
+
+#: src/detail.php:100
+msgid "Internal notes"
+msgstr ""
+
+#: src/QuoteTransfer.php:93
+msgid "Invalid PDF archive"
+msgstr ""
+
+#: src/Admin.php:81
+msgid "Invalid address."
+msgstr ""
+
+#: src/HistoryTransfer.php:55
+msgid "Invalid communication history"
+msgstr ""
+
+#: src/HistoryTransfer.php:57 src/HistoryTransfer.php:58
+msgid "Invalid communication language"
+msgstr ""
+
+#: src/HistoryTransfer.php:48
+msgid "Invalid correction history"
+msgstr ""
+
+#: src/QuoteTransfer.php:66
+msgid "Invalid currency precision"
+msgstr ""
+
+#: src/QuoteTransfer.php:75
+msgid "Invalid discount"
+msgstr ""
+
+#: src/HistoryTransfer.php:41
+msgid "Invalid history"
+msgstr ""
+
+#: src/QuoteEditor.php:159
+msgid "Invalid input or stale quote. Reload and try again."
+msgstr ""
+
+#: src/QuoteTransfer.php:100
+msgid "Invalid language PDF"
+msgstr ""
+
+#: src/QuoteTransfer.php:97
+msgid "Invalid language archive"
+msgstr ""
+
+#: src/Transfer.php:104
+msgid "Invalid or incomplete request."
+msgstr ""
+
+#: src/QuoteTransfer.php:102
+msgid "Invalid order reference"
+msgstr ""
+
+#: src/Frontend.php:117
+msgid "Invalid product or quantity"
+msgstr ""
+
+#: src/QuoteTransfer.php:109
+msgid "Invalid quotation decision"
+msgstr ""
+
+#: src/QuoteTransfer.php:60
+msgid "Invalid quote address"
+msgstr ""
+
+#: src/QuoteTransfer.php:81
+msgid "Invalid quote amount"
+msgstr ""
+
+#: src/QuoteTransfer.php:57
+msgid "Invalid quote contact or currency"
+msgstr ""
+
+#: src/QuoteTransfer.php:50
+msgid "Invalid quote date"
+msgstr ""
+
+#: src/QuoteTransfer.php:40
+msgid "Invalid quote field"
+msgstr ""
+
+#: src/QuoteTransfer.php:83 src/QuoteTransfer.php:85
+msgid "Invalid quote item"
+msgstr ""
+
+#: src/QuoteTransfer.php:45
+msgid "Invalid quote numbering"
+msgstr ""
+
+#: src/QuoteTransfer.php:38
+msgid "Invalid quote revision"
+msgstr ""
+
+#: src/QuoteTransfer.php:35
+msgid "Invalid quote revisions"
+msgstr ""
+
+#: src/QuoteTransfer.php:56
+msgid "Invalid quote snapshot"
+msgstr ""
+
+#: src/QuoteTransfer.php:64
+msgid "Invalid quote terms"
+msgstr ""
+
+#: src/QuoteTransfer.php:105
+msgid "Invalid reminder date"
+msgstr ""
+
+#: src/Frontend.php:110
+msgid "Invalid session"
+msgstr ""
+
+#: src/QuoteTransfer.php:77
+msgid "Invalid shipping"
+msgstr ""
+
+#: src/QuoteTransfer.php:87 src/QuoteTransfer.php:88
+msgid "Invalid translated item"
+msgstr ""
+
+#: src/QuoteTransfer.php:68 src/QuoteTransfer.php:70 src/QuoteTransfer.php:71
+msgid "Invalid translated terms"
+msgstr ""
+
+#: src/detail.php:111 src/quote-editor.php:12 src/quote-editor.php:47 src/QuotePdf.php:194
+msgid "Item"
+msgstr ""
+
+#: src/quote-editor.php:160
+msgid "Item quantity and price"
+msgstr ""
+
+#: src/manual-request.php:36
+msgid "Items"
+msgstr ""
+
+#: src/form.php:22
+msgid "Items with quotation disabled are omitted and remain in your cart."
+msgstr ""
+
+#: src/Transfer.php:255
+msgid "JSON upload failed."
+msgstr ""
+
+#: src/list.php:50
+msgid "Language"
+msgstr ""
+
+#: src/detail.php:32 src/form.php:48 src/manual-request.php:14 src/manual-request.php:24 src/quote-editor.php:130
+msgid "Last name"
+msgstr ""
+
+#: src/Admin.php:92
+msgid "Leave empty to use the WordPress admin address. Replies to confirmations also go here."
+msgstr ""
+
+#: src/PdfSettings.php:107 src/PdfSettings.php:120
+msgid "Left"
+msgstr ""
+
+#: src/Settings.php:72
+msgid "Length"
+msgstr ""
+
+#: src/Requests.php:40
+msgid "LibreRFQ could not create its request table."
+msgstr ""
+
+#: src/ProductRules.php:53 src/ProductRules.php:67 src/ProductRules.php:72
+msgid "LibreRFQ quote requests"
+msgstr ""
+
+#: src/detail.php:81
+msgid "Link account"
+msgstr ""
+
+#: src/detail.php:70
+msgid "Linked account"
+msgstr ""
+
+#: src/Settings.php:83
+msgid "Locked after the first allocation. The seed remains fixed across date prefixes."
+msgstr ""
+
+#: src/PdfSettings.php:100
+msgid "Logo dimensions"
+msgstr ""
+
+#: src/PdfSettings.php:104
+msgid "Logo position"
+msgstr ""
+
+#: src/Mail.php:66
+msgctxt "Mail"
+msgid "Requested items"
+msgstr ""
+
+#: src/PdfSettings.php:87
+msgid "Margins and font sizes"
+msgstr ""
+
+#: src/OrderTransfer.php:177
+msgid "Matching WooCommerce tax rate is missing. Check tax settings."
+msgstr ""
+
+#: src/PdfSettings.php:102
+msgid "Max. height"
+msgstr ""
+
+#: src/PdfSettings.php:101
+msgid "Max. width"
+msgstr ""
+
+#: src/detail.php:65 src/form.php:65 src/MailTemplates.php:83
+msgid "Message"
+msgstr ""
+
+#: src/Mail.php:83
+msgid "Message\n"
+msgstr ""
+
+#: src/Settings.php:60
+msgid "Month"
+msgstr ""
+
+#: src/CustomerAccount.php:21 src/CustomerAccount.php:99
+msgid "My quotations"
+msgstr ""
+
+#: src/ButtonSettings.php:19
+msgid "Need a quote or a larger quantity? Just send us a request."
+msgstr ""
+
+#: src/quote-editor.php:47 src/quote-editor.php:145 src/QuotePdf.php:194
+msgid "Net"
+msgstr ""
+
+#: src/quote-editor.php:47 src/quote-editor.php:78
+msgid "Net unit price"
+msgstr ""
+
+#: src/Admin.php:16
+msgid "New"
+msgstr ""
+
+#: src/MailTemplates.php:69
+msgid "New request (shop)"
+msgstr ""
+
+#: src/Admin.php:90
+msgid "New request recipient"
+msgstr ""
+
+#: src/CustomerAccount.php:135 src/list.php:85
+msgid "Next"
+msgstr ""
+
+#: src/detail.php:72
+msgid "No customer account linked."
+msgstr ""
+
+#: src/Frontend.php:307
+msgid "No items available for quotation."
+msgstr ""
+
+#: src/CustomerAccount.php:132
+msgid "No linked requests found."
+msgstr ""
+
+#: src/QuoteEditor.php:116
+msgid "No matching tax rate for the address."
+msgstr ""
+
+#: src/Frontend.php:303
+msgid "No order placed."
+msgstr ""
+
+#: src/list.php:55
+msgid "No requests found."
+msgstr ""
+
+#: src/Transfer.php:55
+msgid "No requests selected."
+msgstr ""
+
+#: src/Settings.php:67
+msgid "No separator"
+msgstr ""
+
+#: src/QuoteEditor.php:117
+msgid "No supported flat rate or free shipping method found."
+msgstr ""
+
+#: src/Settings.php:84
+msgid "Number or text. Stored in plain text. Do not use a real password."
+msgstr ""
+
+#: src/list.php:9
+msgid "Number, name, company, email, item …"
+msgstr ""
+
+#: src/Admin.php:31 src/Settings.php:52 src/Settings.php:68
+msgid "Numbering"
+msgstr ""
+
+#: src/QuoteTransfer.php:129
+msgid "Offer revision conflict:"
+msgstr ""
+
+#: src/Reminders.php:49
+msgid "Once per latest sent revision, at least one day after sending. Expired, closed, converted or superseded quotes are skipped. Edit the text under Email templates."
+msgstr ""
+
+#: src/CustomerAccount.php:117
+msgid "Order created"
+msgstr ""
+
+#: src/detail.php:183
+msgid "Order unavailable"
+msgstr ""
+
+#: src/quote-editor.php:114 src/QuotePdf.php:265
+msgid "Original language"
+msgstr ""
+
+#: src/manual-request.php:43
+msgid "Out-of-stock items and larger quantities are supported."
+msgstr ""
+
+#: src/quote-editor.php:88
+msgid "Overall discount %"
+msgstr ""
+
+#: src/QuotePdf.php:165
+msgid "Overall discount (included in line totals)"
+msgstr ""
+
+#: src/QuotePdf.php:318
+msgid "PDF generation failed."
+msgstr ""
+
+#: src/QuotePdf.php:296 src/QuotePdf.php:317
+msgid "PDF generation failed. Check the layout and supported characters."
+msgstr ""
+
+#: src/QuotePdf.php:92
+msgid "Page "
+msgstr ""
+
+#: src/PdfSettings.php:112
+msgid "Page footer"
+msgstr ""
+
+#: src/PdfSettings.php:88
+msgid "Page margin"
+msgstr ""
+
+#: src/PdfSettings.php:116
+msgid "Page numbers"
+msgstr ""
+
+#: src/PdfSettings.php:84
+msgid "Paper size"
+msgstr ""
+
+#: src/Admin.php:101 src/quote-editor.php:95 src/quote-editor.php:118 src/quote-editor.php:159 src/QuotePdf.php:260
+msgid "Payment terms"
+msgstr ""
+
+#: src/QuotePdf.php:255
+msgid "Pending"
+msgstr ""
+
+#: src/detail.php:33 src/form.php:50 src/manual-request.php:16 src/PdfSettings.php:91
+msgid "Phone"
+msgstr ""
+
+#: src/MailTemplates.php:74
+msgid "Placeholders:"
+msgstr ""
+
+#: src/MailTemplates.php:16
+msgid "Please check availability and shipping costs before quoting."
+msgstr ""
+
+#: src/Settings.php:24
+msgid "Please check the prefix and seed."
+msgstr ""
+
+#: src/Frontend.php:206
+msgid "Please check the required fields, email address and quantities."
+msgstr ""
+
+#: src/quote-editor.php:130
+msgid "Postal code"
+msgstr ""
+
+#: src/Settings.php:57
+msgid "Prefix"
+msgstr ""
+
+#: src/CustomerAccount.php:134 src/list.php:85
+msgid "Previous"
+msgstr ""
+
+#: src/Privacy.php:71
+msgid "Previous request data"
+msgstr ""
+
+#: src/quote-editor.php:87
+msgid "Pricing and shipping"
+msgstr ""
+
+#: src/form.php:16
+msgid "Privacy policy"
+msgstr ""
+
+#: src/ButtonSettings.php:70
+msgid "Product button"
+msgstr ""
+
+#: src/ButtonSettings.php:71
+msgid "Product hint text"
+msgstr ""
+
+#: src/ProductRules.php:44
+msgid "Products inherit the nearest category rule. Explicit product settings take precedence."
+msgstr ""
+
+#: src/QuotePdf.php:194
+msgid "Qty"
+msgstr ""
+
+#: src/form.php:30 src/form.php:38 src/manual-request.php:40 src/manual-request.php:46 src/quote-editor.php:47 src/quote-editor.php:68 src/quote-editor.php:77
+msgid "Quantity"
+msgstr ""
+
+#: src/PdfSettings.php:126 src/Privacy.php:66 src/QuotePdf.php:136
+msgid "Quotation"
+msgstr ""
+
+#: src/QuoteDecision.php:150
+msgid "Quotation decision"
+msgstr ""
+
+#: src/QuoteTransfer.php:132
+msgid "Quotation decision conflict"
+msgstr ""
+
+#: src/MailTemplates.php:20
+msgid "Quotation decision · {reference}"
+msgstr ""
+
+#: src/detail.php:144
+msgid "Quotation language"
+msgstr ""
+
+#: src/detail.php:190 src/quote-editor.php:6
+msgid "Quote"
+msgstr ""
+
+#: src/detail.php:177
+msgid "Quote acceptance and order"
+msgstr ""
+
+#: src/Admin.php:30 src/ButtonSettings.php:73
+msgid "Quote buttons"
+msgstr ""
+
+#: src/Admin.php:28 src/Admin.php:87 src/MailTemplates.php:69
+msgid "Quote delivery"
+msgstr ""
+
+#: src/detail.php:154
+msgid "Quote details reviewed. Confirm email delivery"
+msgstr ""
+
+#: src/Settings.php:47
+msgid "Quote format saved."
+msgstr ""
+
+#: src/Admin.php:32 src/PdfSettings.php:75
+msgid "Quote layout"
+msgstr ""
+
+#: src/ButtonSettings.php:17
+msgid "Quote list"
+msgstr ""
+
+#: src/ButtonSettings.php:70
+msgid "Quote list link"
+msgstr ""
+
+#: src/QuotePdf.php:140
+msgid "Quote no."
+msgstr ""
+
+#: src/Settings.php:95
+msgid "Quote numbers · revision suffix"
+msgstr ""
+
+#: src/Privacy.php:23
+msgid "Quote requests store contact and address data, requested products, messages, quote documents and communication records. The data is used to prepare and process quotations. Short-lived hashed identifiers limit automated submissions. Quote and order records may require separate retention review."
+msgstr ""
+
+#: src/list.php:19
+msgid "Quote revisions imported"
+msgstr ""
+
+#: src/Admin.php:18 src/Communication.php:29 src/CustomerAccount.php:105
+msgid "Quote sent"
+msgstr ""
+
+#: src/Admin.php:73
+msgid "Quote settings saved."
+msgstr ""
+
+#: src/quote-editor.php:93
+msgid "Quote terms"
+msgstr ""
+
+#: src/QuotePdf.php:140
+msgctxt "QuotePdf"
+msgid "Date"
+msgstr ""
+
+#: src/QuotePdf.php:260
+msgctxt "QuotePdf"
+msgid "Delivery"
+msgstr ""
+
+#: src/QuoteEditor.php:118
+msgid "Quotes with custom lines require manual pricing."
+msgstr ""
+
+#: src/Settings.php:70
+msgid "Random · digits only"
+msgstr ""
+
+#: src/Settings.php:69
+msgid "Random · letters and digits"
+msgstr ""
+
+#: src/quote-editor.php:152
+msgid "Recalculates the saved draft using current WooCommerce prices, tax and shipping."
+msgstr ""
+
+#: src/Communication.php:28
+msgid "Received"
+msgstr ""
+
+#: src/detail.php:143 src/detail.php:151
+msgid "Recipient"
+msgstr ""
+
+#: src/Mail.php:76
+msgid "Reference: "
+msgstr ""
+
+#: src/detail.php:35 src/manual-request.php:26
+msgid "Region"
+msgstr ""
+
+#: src/Reminders.php:41
+msgid "Reminder settings saved."
+msgstr ""
+
+#: src/Frontend.php:132 src/manual-request.php:41 src/PdfSettings.php:99 src/quote-editor.php:47 src/quote-editor.php:62
+msgid "Remove"
+msgstr ""
+
+#: src/PdfSettings.php:110
+msgid "Repeat header"
+msgstr ""
+
+#: src/Privacy.php:59 src/QuotePdf.php:140
+msgid "Request"
+msgstr ""
+
+#: src/form.php:7
+msgid "Request a quotation. A confirmation will be sent by email."
+msgstr ""
+
+#: src/ButtonSettings.php:15 src/form.php:6
+msgid "Request a quote"
+msgstr ""
+
+#: src/ButtonSettings.php:70
+msgid "Request button"
+msgstr ""
+
+#: src/Privacy.php:60
+msgid "Request data"
+msgstr ""
+
+#: src/manual-request.php:18
+msgid "Request language"
+msgstr ""
+
+#: src/list.php:46
+msgid "Request number"
+msgstr ""
+
+#: src/Mail.php:65
+msgid "Request number: "
+msgstr ""
+
+#: src/Settings.php:53
+msgid "Request numbers"
+msgstr ""
+
+#: src/Frontend.php:302
+msgid "Request saved"
+msgstr ""
+
+#: src/MailTemplates.php:18
+msgid "Request status · {reference}"
+msgstr ""
+
+#: src/Frontend.php:200
+msgid "Request temporarily blocked. Try again later."
+msgstr ""
+
+#: src/detail.php:112 src/quote-editor.php:12
+msgid "Requested"
+msgstr ""
+
+#: src/detail.php:109
+msgid "Requested items (original)"
+msgstr ""
+
+#: src/Frontend.php:162
+msgid "Requested quantity"
+msgstr ""
+
+#: src/Admin.php:27 src/list.php:5
+msgid "Requests"
+msgstr ""
+
+#: src/list.php:15
+msgid "Reset"
+msgstr ""
+
+#: src/detail.php:92
+msgid "Review"
+msgstr ""
+
+#: src/quote-editor.php:15
+msgid "Review manually"
+msgstr ""
+
+#: src/quote-editor.php:11
+msgid "Review stock · shortage or unknown availability"
+msgstr ""
+
+#: src/QuoteDecision.php:165
+msgid "Review the PDF offer you received before making your decision."
+msgstr ""
+
+#: src/PdfSettings.php:106 src/PdfSettings.php:120
+msgid "Right"
+msgstr ""
+
+#: src/QuotePdf.php:249
+msgid "SKU"
+msgstr ""
+
+#: src/detail.php:63
+msgid "Same as billing"
+msgstr ""
+
+#: src/list.php:22
+msgid "Same reference, different data. Changes were not applied."
+msgstr ""
+
+#: src/QuotePdf.php:285
+msgid "Sample item"
+msgstr ""
+
+#: src/QuotePdf.php:144
+msgid "Sample quotation"
+msgstr ""
+
+#: src/detail.php:102
+msgid "Save"
+msgstr ""
+
+#: src/ButtonSettings.php:92
+msgid "Save buttons"
+msgstr ""
+
+#: src/Settings.php:90
+msgid "Save changes"
+msgstr ""
+
+#: src/detail.php:52
+msgid "Save contact"
+msgstr ""
+
+#: src/quote-editor.php:139
+msgid "Save draft"
+msgstr ""
+
+#: src/quote-editor.php
+msgid "Save your changes before finalizing."
+msgstr ""
+
+#: src/PdfSettings.php:130
+msgid "Save layout"
+msgstr ""
+
+#: src/Settings.php:102
+msgid "Save quote format"
+msgstr ""
+
+#: src/Admin.php:153
+msgid "Save quote settings"
+msgstr ""
+
+#: src/Reminders.php:50
+msgid "Save reminders"
+msgstr ""
+
+#: src/MailTemplates.php:88
+msgid "Save templates"
+msgstr ""
+
+#: src/quote-editor.php:144
+msgid "Saved totals after discounts"
+msgstr ""
+
+#: src/Admin.php:84 src/ButtonSettings.php:68 src/MailTemplates.php:66 src/PdfSettings.php:70 src/Settings.php:35
+msgid "Saved."
+msgstr ""
+
+#: src/list.php:9
+msgid "Search"
+msgstr ""
+
+#: src/Admin.php:121
+msgid "Search country …"
+msgstr ""
+
+#: src/manual-request.php:39 src/quote-editor.php:67
+msgid "Search products …"
+msgstr ""
+
+#: src/Transfer.php:166
+msgid "Select a full LibreRFQ JSON export."
+msgstr ""
+
+#: src/detail.php:206
+msgid "Select a valid, finalized quote for order creation."
+msgstr ""
+
+#: src/list.php:45
+msgid "Select page"
+msgstr ""
+
+#: src/Admin.php:122
+msgid "Select visible"
+msgstr ""
+
+#: src/Admin.php:114
+msgid "Selected countries only"
+msgstr ""
+
+#: src/list.php:34
+msgid "Selected requests"
+msgstr ""
+
+#: src/detail.php:152
+msgid "Send an update on the current request status."
+msgstr ""
+
+#: src/detail.php:159
+msgid "Send quotation"
+msgstr ""
+
+#: src/detail.php:161
+msgid "Send status"
+msgstr ""
+
+#: src/Settings.php:64
+msgid "Separator"
+msgstr ""
+
+#: src/Settings.php:71
+msgid "Sequential"
+msgstr ""
+
+#: src/Settings.php:32
+msgid "Series already started. Choose a new prefix."
+msgstr ""
+
+#: src/Settings.php:88
+msgid "Series already started. Choose another prefix for this change."
+msgstr ""
+
+#: src/Frontend.php:192
+msgid "Session or cart changed. Please review your cart."
+msgstr ""
+
+#: src/Settings.php:59
+msgctxt "Settings"
+msgid "Date"
+msgstr ""
+
+#: src/form.php:60
+msgid "Ship to a different address"
+msgstr ""
+
+#: src/QuotePdf.php:255
+msgid "Shipping"
+msgstr ""
+
+#: src/quote-editor.php:92
+msgid "Shipping VAT %"
+msgstr ""
+
+#: src/detail.php:37 src/detail.php:62 src/form.php:62 src/manual-request.php:31 src/quote-editor.php:131 src/QuotePdf.php:150
+msgid "Shipping address"
+msgstr ""
+
+#: src/Mail.php:80
+msgid "Shipping address\n"
+msgstr ""
+
+#: src/quote-editor.php:91 src/quote-editor.php:158
+msgid "Shipping cost"
+msgstr ""
+
+#: src/QuoteEditor.php:120
+msgid "Shop calculation could not be determined. Review the terms manually."
+msgstr ""
+
+#: src/quote-editor.php:15
+msgid "Shortage"
+msgstr ""
+
+#: src/ProductRules.php:34
+msgid "Show automatically"
+msgstr ""
+
+#: src/ButtonSettings.php:82
+msgid "Show product hint text"
+msgstr ""
+
+#: src/Privacy.php:120
+msgid "Some LibreRFQ records involve a finalized quote, an order, a corrected request or a different contact. Review them individually before deletion."
+msgstr ""
+
+#: src/quote-editor.php:118 src/QuotePdf.php:260
+msgid "Special terms"
+msgstr ""
+
+#: src/quote-editor.php:54 src/quote-editor.php:81
+msgid "Standard"
+msgstr ""
+
+#: src/Frontend.php:288 src/quote-editor.php:130
+msgid "State / region"
+msgstr ""
+
+#: src/Privacy.php:61
+msgid "Status"
+msgstr ""
+
+#: src/detail.php:172 src/MailTemplates.php:69
+msgid "Status update"
+msgstr ""
+
+#: src/detail.php:199
+msgid "Stock is insufficient or unknown."
+msgstr ""
+
+#: src/OrderTransfer.php:176
+msgid "Stock is insufficient or unknown. Confirm availability first."
+msgstr ""
+
+#: src/detail.php:34 src/Frontend.php:284 src/manual-request.php:24 src/quote-editor.php:130
+msgid "Street address"
+msgstr ""
+
+#: src/MailTemplates.php:82
+msgid "Subject"
+msgstr ""
+
+#: src/ButtonSettings.php:18
+msgid "Submit request"
+msgstr ""
+
+#: src/Privacy.php:74
+msgid "Submitted"
+msgstr ""
+
+#: src/detail.php:173
+msgid "Submitted for delivery"
+msgstr ""
+
+#: src/PdfSettings.php:90
+msgid "Table text"
+msgstr ""
+
+#: src/PdfSettings.php:91
+msgid "Tax / VAT ID"
+msgstr ""
+
+#: src/quote-editor.php:53 src/quote-editor.php:81
+msgid "Tax class"
+msgstr ""
+
+#: src/ButtonSettings.php:78
+msgid "Text color"
+msgstr ""
+
+#: src/MailTemplates.php:17
+msgid "Thank you for your inquiry. Please find your quotation attached."
+msgstr ""
+
+#: src/Frontend.php:300
+msgid "The confirmation email could not be sent. Please keep your request number and do not resubmit."
+msgstr ""
+
+#: src/detail.php:197
+msgid "The customer accepted this quote revision."
+msgstr ""
+
+#: src/MailTemplates.php:21
+msgid "The customer recorded the following decision: {decision}."
+msgstr ""
+
+#: src/QuoteDecision.php:161
+msgid "The decision could not be recorded. Reload and check the offer status."
+msgstr ""
+
+#: src/detail.php:203
+msgid "The new order is pending payment. Manage payment, invoicing and fulfillment in WooCommerce."
+msgstr ""
+
+#: src/detail.php:51
+msgid "The previous version is archived. Finalized quotes retain their original contact details."
+msgstr ""
+
+#: src/Admin.php:185
+msgid "The request has changed. Copy your notes and reload the request."
+msgstr ""
+
+#: src/manual-request.php:51
+msgid "The request is saved. You can then create and send a quotation."
+msgstr ""
+
+#: src/Settings.php:30
+msgid "The seed is permanently locked after the first allocation."
+msgstr ""
+
+#: src/Admin.php:132
+msgid "The selection always respects WooCommerce shipping countries. All other countries remain eligible for manual review."
+msgstr ""
+
+#: src/Frontend.php:129
+msgid "These requested quantities are included when requesting a quote for the cart."
+msgstr ""
+
+#: src/QuoteDecision.php:172
+msgid "This quotation is no longer available for a decision."
+msgstr ""
+
+#: src/QuoteDecision.php:122
+msgid "This quotation link is unavailable."
+msgstr ""
+
+#: src/QuotePdf.php:257
+msgid "Total"
+msgstr ""
+
+#: src/quote-editor.php:112
+msgid "Translations of quote content"
+msgstr ""
+
+#: src/PdfSettings.php:79
+msgid "Two-page sample using saved settings. Save changes first."
+msgstr ""
+
+#: src/Settings.php:66
+msgid "Underscore (_)"
+msgstr ""
+
+#: src/QuotePdf.php:194
+msgid "Unit net"
+msgstr ""
+
+#: src/detail.php:113
+msgid "Unit price"
+msgstr ""
+
+#: src/detail.php:128
+msgid "Unit prices at submission. Recheck quantities, shipping and taxes before quoting."
+msgstr ""
+
+#: src/detail.php:84
+msgid "Unlink account"
+msgstr ""
+
+#: src/detail.php:41
+msgid "Use a different shipping address"
+msgstr ""
+
+#: src/quote-editor.php:23
+msgid "Use current contact details from request"
+msgstr ""
+
+#: src/ButtonSettings.php:76
+msgid "Use custom button colors"
+msgstr ""
+
+#: src/quote-editor.php:47 src/quote-editor.php:145 src/QuotePdf.php:194
+msgid "VAT"
+msgstr ""
+
+#: src/quote-editor.php:47 src/quote-editor.php:79
+msgid "VAT %"
+msgstr ""
+
+#: src/quote-editor.php:160
+msgid "Valid contact email"
+msgstr ""
+
+#: src/CustomerAccount.php:116 src/quote-editor.php:94 src/QuoteDecision.php:160 src/QuotePdf.php:260
+msgid "Valid until"
+msgstr ""
+
+#: src/quote-editor.php:158
+msgid "Valid until (today or later)"
+msgstr ""
+
+#: src/Admin.php:100
+msgid "Validity (days)"
+msgstr ""
+
+#: src/Frontend.php:154
+msgid "Variation"
+msgstr ""
+
+#: src/quote-editor.php:39
+msgid "View PDF"
+msgstr ""
+
+#: src/PdfSettings.php:77
+msgid "View sample PDF"
+msgstr ""
+
+#: src/detail.php:181
+msgid "WooCommerce order"
+msgstr ""
+
+#: src/QuoteEditor.php:115
+msgid "WooCommerce taxes are disabled."
+msgstr ""
+
+#: src/Settings.php:60
+msgid "Year"
+msgstr ""
+
+#: src/form.php:20
+msgid "You can request larger quantities. Your cart stays unchanged."
+msgstr ""
+
+#: src/QuoteDecision.php:163
+msgid "Your decision has been recorded."
+msgstr ""
+
+#: src/MailTemplates.php:20
+msgid "Your decision has been recorded: {decision}. We will contact you about the next steps."
+msgstr ""
+
+#: src/Frontend.php:301
+msgid "Your quotation has also been sent by email."
+msgstr ""
+
+#: src/MailTemplates.php:19
+msgid "Your quotation {reference} expires soon"
+msgstr ""
+
+#: src/MailTemplates.php:17
+msgid "Your quotation · {reference}"
+msgstr ""
+
+#: src/OrderTransfer.php:19 src/QuotePdf.php:141
+msgid "Your reference"
+msgstr ""
+
+#: src/MailTemplates.php:16
+msgid "[{shop}] New quote request · {reference}"
+msgstr ""
+
+#: src/MailTemplates.php:21
+msgid "[{shop}] Quotation decision · {reference}"
+msgstr ""
+
+#: src/MailTemplates.php:15
+msgid "[{shop}] Quote request received · {reference}"
+msgstr ""
+
+#: src/Admin.php:142
+msgid "countries selected"
+msgstr ""
+
+#: src/QuotePdf.php:269
+msgid "days"
+msgstr ""
+
+#: src/detail.php:35
+msgctxt "detail"
+msgid "Postal code"
+msgstr ""
+
+#: src/detail.php:33 src/detail.php:58
+msgctxt "detail"
+msgid "Reference"
+msgstr ""
+
+#: src/form.php:51
+msgctxt "form"
+msgid "Reference"
+msgstr ""
+
+#: src/form.php:19
+msgctxt "form"
+msgid "Requested items"
+msgstr ""
+
+#: src/list.php:47
+msgctxt "list"
+msgid "Received"
+msgstr ""
+
+#: src/manual-request.php:25
+msgctxt "manual-request"
+msgid "Postal code"
+msgstr ""
+
+#: src/manual-request.php:17
+msgctxt "manual-request"
+msgid "Reference"
+msgstr ""
+
+#: src/quote-editor.php:96
+msgctxt "quote-editor"
+msgid "Delivery"
+msgstr ""
+
+#: src/list.php:16
+msgid "results"
+msgstr ""
+
+#: src/Admin.php:129
+msgid "shipping disabled"
+msgstr ""
